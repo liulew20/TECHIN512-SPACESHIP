@@ -14,4 +14,4 @@
 ### I built the structure by 3D printer and designed the model by Fusion 360. I tried to design the console as small as posible that will make the player easy to carry around. Also, I rounded up the corner of the console, so when the player holding it there will be no sharp corners. Lastly, The LED screen, Encoder and the On/Off button will be located on top of the console. And the Type C outlet and the Pixel LED light are locate on the side of it. 
 
 ## Youtube Link of my Game Demo
-###
+### https://youtube.com/shorts/1fxoIbn6aAw?si=cXRNqpez4wnFQ9Gy 
